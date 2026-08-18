@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Dino Run — Jogo do Dinossauro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="game-container">
+
+    <!-- HUD (placar, velocidade, tempo, áudio) -->
+    <div id="hud">
+      <button id="audio-toggle" title="Ligar/Desligar som" aria-label="Ligar ou desligar som">🔊</button>
+      <div id="hud-stats">
+        <span id="speed-display">Velocidade: 1.0x</span>
+        <span id="time-display">Tempo: 0.0s</span>
+      </div>
+      <div id="score-board">
+        <span id="hi-score">HI 0000</span>
+        <span id="score">0000</span>
+      </div>
+    </div>
+
+    <!-- Área do jogo -->
+    <canvas id="game-canvas"></canvas>
+
+    <!-- Tela inicial -->
+    <div id="start-screen" class="overlay">
+      <h1>🦖 DINO RUN</h1>
+      <p>Pressione <strong>Espaço</strong>, <strong>W</strong> ou <strong>↑</strong> para pular<br>
+         <strong>↓</strong> ou <strong>S</strong> para agachar</p>
+      <button id="start-btn" class="game-btn">▶ JOGAR</button>
+      <p class="hint">Toque na tela para pular (celular)</p>
+    </div>
+
+    <!-- Tela de Game Over -->
+    <div id="gameover-screen" class="overlay hidden">
+      <h1>GAME OVER</h1>
+      <p id="final-score-text">Pontuação: 0</p>
+      <p id="final-time-text">Tempo sobrevivido: 0.0s</p>
+      <p id="new-record-text" class="hidden">🏆 Novo recorde!</p>
+      <button id="restart-btn" class="game-btn">↻ JOGAR NOVAMENTE</button>
+    </div>
+
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
